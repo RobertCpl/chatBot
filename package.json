@@ -1,0 +1,5 @@
+{
+    "name": "chatai-monorepo",
+    "private": true,
+    "workspaces":["frontend","tools"]
+}
